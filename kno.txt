@@ -1,0 +1,14 @@
+# Continue a sentence
+python -m local_english_model generate "The sun rises in the"
+
+# Interactive mode (type /quit to exit)
+python -m local_english_model chat
+
+# Use a specific checkpoint
+python -m local_english_model generate "Hello" --checkpoint checkpoints/latest.pt
+
+# Show model details
+python -m local_english_model info
+
+# Keep training from where you stopped
+python -m local_english_model train --resume checkpoints/latest.pt

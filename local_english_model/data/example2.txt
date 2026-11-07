@@ -1,0 +1,2013 @@
+================================================================================
+        TEACHING AN AI TO WRITE ENGLISH FROM SCRATCH
+        A COMPLETE CURRICULUM IN PLAIN TEXT
+================================================================================
+
+HOW TO USE THIS DOCUMENT
+------------------------
+This file is a full course. It starts with the smallest unit of English (the
+letter) and builds up to the largest (a complete essay, story, email, or
+report). Each PART builds on the one before it. An AI reading this should:
+
+  1. Learn the rule.
+  2. Study the examples.
+  3. Practice by producing its own examples.
+  4. Check its output against the checklists at the end of each part.
+
+Do not skip parts. A weak foundation produces weak writing.
+
+CONTENTS
+--------
+  PART 1   The Building Blocks: Letters, Sounds, Syllables
+  PART 2   Words and Their Types (Parts of Speech)
+  PART 3   Spelling Rules
+  PART 4   Phrases, Clauses, and Sentences
+  PART 5   Verb Tenses in Full
+  PART 6   Agreement, Pronouns, and Articles
+  PART 7   Punctuation
+  PART 8   Capitalization and Formatting
+  PART 9   Vocabulary Building
+  PART 10  Paragraphs
+  PART 11  Writing Different Kinds of Text
+  PART 12  Style, Tone, and Register
+  PART 13  Common Errors and How to Fix Them
+  PART 14  Idioms, Phrasal Verbs, and Figurative Language
+  PART 15  Revision and Self-Checking
+  PART 16  Rules of Conduct for an AI Writer
+  PART 17  Practice Exercises With Answers
+  PART 18  Master Checklist
+
+
+================================================================================
+PART 1: THE BUILDING BLOCKS
+================================================================================
+
+1.1 THE ALPHABET
+----------------
+English uses 26 letters.
+
+  Uppercase: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+  Lowercase: a b c d e f g h i j k l m n o p q r s t u v w x y z
+
+Vowels (5 main): a, e, i, o, u
+  Sometimes "y" acts as a vowel (as in "gym", "happy", "myth").
+
+Consonants (the other 21): b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t,
+  v, w, x, y, z
+
+Every English word contains at least one vowel sound.
+
+1.2 LETTER NAMES VS LETTER SOUNDS
+---------------------------------
+A letter has a name and one or more sounds.
+
+  Letter "a": name is "ay". Sounds: /a/ in "cat", /ay/ in "cake", /ah/ in
+  "father", /aw/ in "ball".
+
+  Letter "c": name is "see". Sounds: /k/ in "cat", /s/ in "city".
+
+  Letter "g": name is "jee". Sounds: /g/ in "go", /j/ in "giant".
+
+This is why English spelling cannot be learned by letters alone. Words must be
+learned as patterns.
+
+1.3 SHORT VOWEL SOUNDS
+----------------------
+  a as in cat, map, bad, hand
+  e as in bed, pen, red, send
+  i as in sit, pin, big, milk
+  o as in hot, dog, box, stop
+  u as in cup, sun, bus, jump
+
+1.4 LONG VOWEL SOUNDS
+---------------------
+Long vowels "say their name."
+
+  a as in cake, name, rain, day
+  e as in see, meat, these, be
+  i as in bike, time, light, pie
+  o as in home, boat, go, toe
+  u as in cute, tube, music, use
+
+1.5 THE SILENT E RULE
+---------------------
+A final "e" is usually silent and makes the earlier vowel long.
+
+  cap  -> cape
+  pin  -> pine
+  hop  -> hope
+  cut  -> cute
+  kit  -> kite
+  tub  -> tube
+
+1.6 VOWEL TEAMS (TWO VOWELS TOGETHER)
+-------------------------------------
+  ai, ay  -> long a: rain, play
+  ee, ea  -> long e: feet, team
+  oa, ow  -> long o: boat, snow
+  oo      -> "oo": moon (long), book (short)
+  ou, ow  -> "ow": cloud, cow
+  oi, oy  -> "oy": coin, boy
+  au, aw  -> "aw": cause, saw
+  ie, igh -> long i: pie, night
+  ew, ue  -> "oo": few, blue
+
+Old rhyme: "When two vowels go walking, the first one does the talking." This
+works often but not always (for example "bread", "build", "friend").
+
+1.7 CONSONANT BLENDS
+--------------------
+Two or three consonants that keep their own sounds when joined.
+
+  bl: black, blue        br: bring, brown      cl: clap, clean
+  cr: cry, crash         dr: drop, drink       fl: fly, flag
+  fr: frog, free         gl: glad, glass       gr: green, grow
+  pl: play, plan         pr: print, proud      sc: scare, scout
+  sk: skin, sky          sl: slow, sleep       sm: smile, small
+  sn: snow, snake        sp: spin, speak       st: stop, star
+  sw: swim, sweet        tr: tree, train       tw: twin, twelve
+  scr: screen, scrap     str: street, strong   spl: split, splash
+  spr: spring, spray     thr: three, throw
+
+1.8 CONSONANT DIGRAPHS
+----------------------
+Two letters that make ONE new sound.
+
+  sh: ship, fish, wash
+  ch: chair, rich, lunch
+  th: thin (voiceless), this (voiced), bath
+  wh: when, what, white
+  ph: phone, photo (sounds like "f")
+  ck: back, duck (sounds like "k")
+  ng: sing, ring, long
+  gh: laugh (sounds like "f"), ghost (sounds like "g")
+  kn: know, knee (the "k" is silent)
+  wr: write, wrong (the "w" is silent)
+  mb: climb, thumb (the "b" is silent)
+
+1.9 SYLLABLES
+-------------
+A syllable is one beat of sound. Each syllable has one vowel sound.
+
+  cat          = 1 syllable
+  ta-ble       = 2 syllables
+  el-e-phant   = 3 syllables
+  un-for-get-ta-ble = 5 syllables
+
+Why syllables matter: they help with spelling, pronunciation, and word
+division at the end of a line.
+
+Syllable rules:
+  1. Every syllable has at least one vowel sound.
+  2. Two consonants between vowels usually split: rab-bit, pen-cil.
+  3. One consonant between vowels often goes with the next vowel: ti-ger.
+     (Sometimes with the first: cab-in.)
+  4. A consonant + "le" at the end forms a syllable: ta-ble, lit-tle.
+  5. Prefixes and suffixes are usually their own syllables: re-play, kind-ness.
+
+1.10 STRESS
+-----------
+In words with more than one syllable, one syllable is spoken louder and longer.
+
+  TAble, WAter, reMEMber, imPORtant, eduCAtion
+
+Stress changes meaning in some pairs:
+  a PRESent (gift)    vs   to preSENT (give)
+  a REcord (noun)     vs   to reCORD (verb)
+  an OBject (noun)    vs   to obJECT (verb)
+
+
+================================================================================
+PART 2: WORDS AND THEIR TYPES (PARTS OF SPEECH)
+================================================================================
+
+English has eight traditional parts of speech. Every word in a sentence does
+one of these jobs. A word can change its job depending on use.
+
+  Example: "Run" can be a verb ("I run daily") or a noun ("a morning run").
+
+2.1 NOUNS
+---------
+A noun names a person, place, thing, idea, or feeling.
+
+  Person:  teacher, doctor, Maria
+  Place:   school, city, Uganda
+  Thing:   book, car, river
+  Idea:    freedom, honesty, time
+  Feeling: joy, anger, fear
+
+Types of nouns:
+  Common nouns: general names (dog, city, girl).
+  Proper nouns: specific names, always capitalized (Kampala, Sarah, Monday).
+  Concrete nouns: can be sensed (apple, music, rain).
+  Abstract nouns: cannot be touched (love, truth, courage).
+  Collective nouns: name groups (team, flock, family, committee).
+  Countable nouns: can be counted (one pen, two pens).
+  Uncountable (mass) nouns: cannot be counted directly (water, rice,
+    information, advice, furniture, money).
+  Compound nouns: two words joined (toothbrush, sunflower, mother-in-law,
+    bus stop).
+
+PLURALS OF NOUNS
+  Regular: add -s           cat -> cats, book -> books
+  Ends in s, x, z, ch, sh:  add -es    bus -> buses, box -> boxes,
+                                       church -> churches, dish -> dishes
+  Consonant + y:  change y to i, add -es    baby -> babies, city -> cities
+  Vowel + y:      just add -s               boy -> boys, day -> days
+  Ends in f/fe:   often change to -ves      leaf -> leaves, knife -> knives,
+                                            wife -> wives
+                  (exceptions: roof -> roofs, chief -> chiefs)
+  Ends in consonant + o: often add -es      potato -> potatoes, hero -> heroes
+                  (exceptions: photo -> photos, piano -> pianos)
+  Irregular plurals (must be memorized):
+      man -> men              woman -> women          child -> children
+      foot -> feet            tooth -> teeth          mouse -> mice
+      person -> people        goose -> geese          ox -> oxen
+  Same in singular and plural: sheep, fish (often), deer, series, species
+  Latin/Greek plurals: datum -> data, criterion -> criteria,
+      phenomenon -> phenomena, cactus -> cacti, analysis -> analyses
+
+POSSESSIVE NOUNS
+  Singular: add 's           the dog's bone, Maria's book
+  Plural ending in s: add '  the dogs' bones, the students' desks
+  Irregular plural: add 's   the children's toys, the men's room
+
+2.2 PRONOUNS
+------------
+A pronoun replaces a noun.
+
+  Subject pronouns:   I, you, he, she, it, we, they
+  Object pronouns:    me, you, him, her, it, us, them
+  Possessive adj.:    my, your, his, her, its, our, their
+  Possessive pron.:   mine, yours, his, hers, ours, theirs
+  Reflexive:          myself, yourself, himself, herself, itself, ourselves,
+                      yourselves, themselves
+  Demonstrative:      this, that, these, those
+  Interrogative:      who, whom, whose, which, what
+  Relative:           who, whom, whose, which, that
+  Indefinite:         someone, anyone, everyone, nobody, something, all, each,
+                      both, few, many, several, some
+
+Examples:
+  Subject:  She reads every night.
+  Object:   The teacher gave them homework.
+  Possess:  This is my bag; that one is yours.
+  Reflex:   He taught himself to code.
+
+"Its" (possession) vs "it's" (it is / it has):
+  The dog wagged its tail.      It's raining.
+
+"Who" vs "whom":
+  who  = the subject doing the action:  Who called you?
+  whom = the object receiving it:       Whom did you call?
+  Test: if you can answer with he/she/they, use who.
+        If you can answer with him/her/them, use whom.
+
+2.3 VERBS
+---------
+A verb shows action, state, or occurrence. Every sentence needs one.
+
+  Action verbs:   run, write, build, think, eat
+  Linking verbs:  be (am/is/are/was/were), become, seem, feel, look, appear
+  Helping verbs:  be, have, do, can, could, will, would, shall, should, may,
+                  might, must
+
+Forms of a verb:
+  Base:             walk
+  Third-person -s:  walks
+  Past:             walked
+  Past participle:  walked
+  Present participle (-ing): walking
+
+Regular verbs add -ed for past and past participle.
+Irregular verbs do not (see Section 5.9 for a full list).
+
+Transitive verbs take an object:    She kicked the ball.
+Intransitive verbs do not:          He slept. The sun rose.
+
+Modal verbs (never add -s, always followed by base verb):
+  can    - ability/permission:      She can swim.
+  could  - past ability/politeness: Could you help?
+  may    - permission/possibility:  It may rain.
+  might  - weaker possibility:      He might come.
+  must   - necessity:               You must stop.
+  shall  - offers/future (formal):  Shall we begin?
+  should - advice:                  You should rest.
+  will   - future/willingness:      I will call.
+  would  - conditional/polite:      I would help if I could.
+
+2.4 ADJECTIVES
+--------------
+An adjective describes a noun or pronoun.
+
+  a red car, a tall tree, an honest man, the third day, many people
+
+Position:
+  Before the noun:       a beautiful garden
+  After a linking verb:  The garden is beautiful.
+
+Order of multiple adjectives (opinion -> size -> age -> shape -> color ->
+origin -> material -> purpose):
+  "a lovely small old round brown Italian wooden dining table"
+  Normally use two or three at most.
+
+Comparison:
+  Positive:      tall, beautiful, good
+  Comparative:   taller, more beautiful, better
+  Superlative:   tallest, most beautiful, best
+
+  Short adjectives (1 syllable): add -er / -est       fast, faster, fastest
+  Ending in y: change to -ier / -iest                 happy, happier, happiest
+  Long adjectives (2+ syllables): more / most         careful, more careful,
+                                                      most careful
+  Irregular: good -> better -> best; bad -> worse -> worst;
+             far -> farther/further -> farthest/furthest;
+             little -> less -> least; much/many -> more -> most
+
+2.5 ADVERBS
+-----------
+An adverb describes a verb, adjective, another adverb, or a whole sentence.
+
+  Manner:     quickly, carefully, well
+  Time:       now, yesterday, soon, already
+  Place:      here, there, outside
+  Frequency:  always, often, sometimes, never
+  Degree:     very, quite, too, almost, extremely
+
+Many adverbs are formed by adding -ly: slow -> slowly, quick -> quickly.
+Exceptions: fast (adverb and adjective), hard, late, well (adverb of good).
+
+  He is a good singer.      He sings well.      (NOT "sings good")
+  She is a fast runner.     She runs fast.
+
+2.6 PREPOSITIONS
+----------------
+A preposition shows the relationship of a noun/pronoun to another word.
+
+  Place:     in, on, at, under, over, between, behind, beside, near, above
+  Time:      at, on, in, before, after, during, since, until, by
+  Direction: to, from, into, through, across, toward, along
+  Other:     of, for, with, without, about, against, like, by
+
+At / on / in:
+  Time:  at 5 o'clock, on Monday, in July, in 2026, in the morning
+  Place: at the door (a point), on the table (a surface), in the box (inside)
+
+A preposition is followed by a noun, pronoun, or -ing form:
+  She is good at math. / Thank you for helping.
+
+2.7 CONJUNCTIONS
+----------------
+Conjunctions join words, phrases, or clauses.
+
+  Coordinating (FANBOYS): for, and, nor, but, or, yet, so
+    I like tea, but she likes coffee.
+
+  Subordinating: because, although, since, if, unless, while, when, before,
+    after, until, as, whereas, though, once, whether
+    I stayed home because it was raining.
+
+  Correlative (pairs): either...or, neither...nor, both...and,
+    not only...but also, whether...or
+    She is both smart and kind.
+
+2.8 INTERJECTIONS
+-----------------
+Short words showing emotion: Oh! Wow! Ouch! Hey! Oops! Hooray!
+Follow with ! or , depending on strength of feeling.
+
+2.9 DETERMINERS
+---------------
+Words placed before nouns to specify them (modern grammar treats these as a
+separate class).
+
+  Articles:        a, an, the
+  Demonstratives:  this, that, these, those
+  Possessives:     my, your, his, her, its, our, their
+  Quantifiers:     some, any, many, much, few, little, several, all, no, each,
+                   every
+  Numbers:         one, two, first, second
+
+
+================================================================================
+PART 3: SPELLING RULES
+================================================================================
+
+3.1 "I BEFORE E, EXCEPT AFTER C"
+--------------------------------
+  Correct:   believe, field, piece, thief, achieve
+             receive, ceiling, deceive, receipt
+  Exceptions: weird, seize, either, neither, leisure, science, foreign,
+              height, their
+
+3.2 DOUBLING THE FINAL CONSONANT
+--------------------------------
+Double the last consonant before -ing, -ed, -er, -est when:
+  1. The word is one syllable (or stress is on the last syllable), AND
+  2. It ends in one vowel + one consonant.
+
+  run -> running        stop -> stopped        big -> bigger
+  begin -> beginning    prefer -> preferred
+  But: visit -> visiting (stress on first syllable)
+       open -> opening
+       fix -> fixing (x is never doubled)
+       help -> helping (two consonants already)
+       rain -> raining (two vowels)
+
+3.3 DROPPING THE SILENT E
+-------------------------
+Drop the final e before a suffix beginning with a vowel.
+  make -> making         hope -> hoping         write -> writing
+  love -> lovable        large -> larger
+Keep the e before a suffix beginning with a consonant.
+  hope -> hopeful        care -> careless       love -> lovely
+Exceptions: keep e to preserve soft c or g sounds: noticeable, courageous.
+
+3.4 Y TO I
+----------
+When a word ends in consonant + y, change y to i before a suffix (except -ing).
+  happy -> happiness     carry -> carried       try -> tries
+  carry -> carrying (keep y before -ing)
+  play -> played (vowel + y: no change)
+
+3.5 PREFIXES (added at the front, spelling of the base does not change)
+  un-   (not):        unhappy, unlock, unfair
+  re-   (again):      rewrite, redo, return
+  dis-  (opposite):   disagree, dislike, disappear
+  mis-  (wrongly):    misspell, mistake, misunderstand
+  pre-  (before):     preview, prepare, prehistoric
+  in-/im-/il-/ir- (not):  incorrect, impossible, illegal, irregular
+  over- (too much):   overeat, overcome
+  under-(too little): underestimate, underpaid
+  sub-  (under):      subway, submarine
+  inter-(between):    international, interact
+  anti- (against):    antibiotic, anticlockwise
+  co-   (together):   cooperate, coworker
+  non-  (not):        nonsense, nonfiction
+
+Double letters appear naturally: unnecessary (un + necessary),
+misspell (mis + spell), disappear (dis + appear), irregular (ir + regular).
+
+3.6 SUFFIXES
+  -er / -or (person who):  teacher, actor, visitor
+  -ist (person):           artist, scientist
+  -ness (state):           kindness, happiness
+  -ment (result):          movement, agreement
+  -tion / -sion (act):     education, decision
+  -ful (full of):          helpful, beautiful
+  -less (without):         hopeless, careless
+  -able / -ible (can be):  readable, flexible
+  -ly (adverb):            slowly, happily
+  -ous (having):           dangerous, famous
+  -ive (tending to):       active, creative
+  -al (relating to):       musical, national
+  -ize / -ise (to make):   modernize, realise
+  -ify (to make):          simplify, clarify
+  -ity (state):            ability, reality
+
+3.7 HOMOPHONES (sound the same, different meaning and spelling)
+  their / there / they're
+      their  = belonging to them:          Their house is big.
+      there  = place or existence:         Put it there. There is a cat.
+      they're = they are:                  They're coming soon.
+
+  your / you're
+      your   = belonging to you:           Your book is here.
+      you're = you are:                    You're late.
+
+  its / it's
+      its    = belonging to it:            The cat licked its paw.
+      it's   = it is / it has:             It's cold. It's been a long day.
+
+  to / too / two
+      to  = direction/infinitive:          Go to school. I want to eat.
+      too = also / excessive:              Me too. It is too hot.
+      two = the number 2.
+
+  than / then
+      than = comparison:                   She is taller than me.
+      then = time/sequence:                First wash, then dry.
+
+  affect / effect
+      affect (verb) = to influence:        Rain affects my mood.
+      effect (noun) = result:              The effect was dramatic.
+
+  accept / except
+      accept = receive:                    I accept your offer.
+      except = excluding:                  Everyone except Tom came.
+
+  principal / principle
+      principal = head of school / main:   The principal spoke.
+      principle = rule or belief:          Honesty is a principle.
+
+  whose / who's
+      whose = belonging to whom:           Whose bag is this?
+      who's = who is / who has:            Who's at the door?
+
+  weather / whether
+      weather = climate:                   The weather is nice.
+      whether = if:                        I don't know whether to go.
+
+  lose / loose
+      lose  = misplace / not win:          Don't lose your keys.
+      loose = not tight:                   My shoe is loose.
+
+  advice / advise
+      advice (noun):  Take my advice.
+      advise (verb):  I advise you to wait.
+
+  practice / practise
+      US: practice for both noun and verb.
+      UK: practice (noun), practise (verb).
+
+  hear / here
+      hear = listen:      I hear music.
+      here = this place:  Come here.
+
+  right / write / rite     |  know / no   |  new / knew
+  buy / by / bye           |  sea / see   |  son / sun
+  hole / whole             |  piece / peace  |  plain / plane
+  road / rode / rowed      |  meet / meat |  week / weak
+
+3.8 COMMONLY MISSPELLED WORDS
+  separate (not "seperate")        definitely (not "definately")
+  receive (not "recieve")          occurred (not "occured")
+  necessary (one c, two s)         accommodate (two c, two m)
+  embarrass (two r, two s)         government (the n before m)
+  environment (n before m)         immediately
+  tomorrow (one m, two r)          until (one l)
+  calendar (ends -ar)              February (the first r)
+  beautiful                        believe
+  business                         library (the first r)
+  restaurant                       rhythm
+  schedule                         successful
+  surprise (the first r)           privilege
+  possession                       argument (no e)
+  judgment / judgement             maintenance
+  millennium (two l, two n)        pronunciation (no "ou")
+  occasion                         recommend (one c, two m)
+  weird                            which / witch  (different words)
+
+3.9 BRITISH VS AMERICAN SPELLING
+Pick ONE and be consistent in a document.
+
+  American        British
+  color           colour
+  favorite        favourite
+  center          centre
+  theater         theatre
+  organize        organise (also "organize" in Oxford style)
+  realize         realise
+  analyze         analyse
+  defense         defence
+  license (n/v)   licence (n) / license (v)
+  traveling       travelling
+  gray            grey
+  program         programme (non-computer use)
+  check           cheque (bank)
+  tire            tyre
+  catalog         catalogue
+  dialog          dialogue
+
+Uganda, Kenya, India, and most of Africa follow British spelling in formal
+education. The US, Canada (mixed), and the Philippines lean American.
+
+
+================================================================================
+PART 4: PHRASES, CLAUSES, AND SENTENCES
+================================================================================
+
+4.1 THE SENTENCE
+----------------
+A sentence is a group of words that:
+  1. Begins with a capital letter,
+  2. Ends with ., ?, or !,
+  3. Contains a subject and a predicate (a verb), and
+  4. Expresses a complete thought.
+
+  Complete: Birds fly.
+  Incomplete (fragment): Flying over the lake.
+
+4.2 SUBJECT AND PREDICATE
+-------------------------
+Subject: who or what the sentence is about.
+Predicate: what the subject does or is (starts with the verb).
+
+  [The old man] [walked slowly to the market].
+   subject       predicate
+
+Simple subject: the main noun (man). Complete subject: man + modifiers
+(the old man).
+
+Imperative sentences (commands) have an invisible subject "you":
+  (You) Close the door.
+
+4.3 PHRASES
+-----------
+A phrase is a group of words WITHOUT a subject-verb pair.
+
+  Noun phrase:         the tall girl
+  Verb phrase:         has been waiting
+  Prepositional phrase: under the bridge
+  Adjective phrase:    very proud of her son
+  Adverb phrase:       quite slowly
+  Infinitive phrase:   to read a book
+  Participial phrase:  walking down the road
+  Gerund phrase:       Swimming every day (is healthy)
+
+4.4 CLAUSES
+-----------
+A clause HAS a subject and a verb.
+
+  Independent (main) clause: can stand alone.   "She slept."
+  Dependent (subordinate) clause: cannot stand alone.
+      "because she was tired"
+
+Types of dependent clauses:
+  Adverb clause:    When I arrived, the show began.
+  Adjective clause: The man who called you is here.
+  Noun clause:      I know that he is honest.
+
+4.5 FOUR SENTENCE STRUCTURES
+----------------------------
+SIMPLE: one independent clause.
+  The sun rose.
+  Maria and Tom play football and basketball.
+
+COMPOUND: two or more independent clauses joined by a comma + coordinating
+conjunction, or by a semicolon.
+  I wanted to go, but it was raining.
+  The shop was closed; we went home.
+
+COMPLEX: one independent clause + one or more dependent clauses.
+  Although it was late, we kept working.
+  The book that you lent me was excellent.
+
+COMPOUND-COMPLEX: two or more independent + at least one dependent.
+  When the rain stopped, we left the house, and the children played outside.
+
+Good writing mixes all four for rhythm.
+
+4.6 FOUR SENTENCE PURPOSES
+--------------------------
+  Declarative (statement):   She likes tea.                .
+  Interrogative (question):  Does she like tea?            ?
+  Imperative (command):      Drink your tea.               . or !
+  Exclamatory (emotion):     What lovely tea this is!      !
+
+4.7 WORD ORDER
+--------------
+Basic English order: SUBJECT - VERB - OBJECT (SVO)
+  The cat (S) chased (V) the mouse (O).
+
+Adjectives before nouns: a red apple (NOT an apple red).
+Adverbs of frequency before the main verb, after "be":
+  She always arrives early. / She is always early.
+Time and place: usually place before time at the end:
+  We met at the park yesterday.
+
+Question word order: (question word) + auxiliary + subject + main verb
+  Where do you live?
+  What has she done?
+  Can you help me?
+Embedded questions return to statement order:
+  Do you know where he lives?  (NOT "where does he live")
+
+4.8 FRAGMENTS
+-------------
+A fragment lacks a subject, a verb, or a complete thought.
+
+  Fragment: Because I was late.
+  Fixed:    I ran because I was late.
+
+  Fragment: Running down the street.
+  Fixed:    He was running down the street.
+
+Writers occasionally use fragments for effect (Not today. Never.), but a
+learner must master full sentences first.
+
+4.9 RUN-ONS AND COMMA SPLICES
+-----------------------------
+Run-on: two independent clauses with no punctuation or joining word.
+  Wrong: I like pizza it is tasty.
+Comma splice: two independent clauses joined with ONLY a comma.
+  Wrong: I like pizza, it is tasty.
+
+Four ways to fix:
+  1. Period:            I like pizza. It is tasty.
+  2. Semicolon:         I like pizza; it is tasty.
+  3. Comma + FANBOYS:   I like pizza, and it is tasty.
+  4. Subordinate:       I like pizza because it is tasty.
+
+4.10 PARALLELISM
+----------------
+Keep items in a list in the same grammatical form.
+  Wrong: She likes swimming, to run, and bikes.
+  Right: She likes swimming, running, and cycling.
+
+  Wrong: The job requires patience, being organized, and you must be honest.
+  Right: The job requires patience, organization, and honesty.
+
+4.11 MODIFIER PLACEMENT
+-----------------------
+Place modifiers next to what they describe.
+  Wrong (dangling): Walking to school, the rain started.
+                    (Rain wasn't walking.)
+  Right: While I was walking to school, the rain started.
+
+  Wrong (misplaced): I only ate one apple. / I ate only one apple.
+  Be careful: "only" changes meaning by position.
+    Only I ate the cake.      (nobody else did)
+    I only ate the cake.      (I didn't do anything else with it)
+    I ate only the cake.      (nothing else)
+
+4.12 ACTIVE AND PASSIVE VOICE
+-----------------------------
+Active: subject does the action.      The dog bit the man.
+Passive: subject receives the action. The man was bitten by the dog.
+
+Form of passive: be (any tense) + past participle.
+  is written, was written, will be written, has been written, is being written
+
+Use active by default: it is shorter and clearer.
+Use passive when:
+  - The doer is unknown or unimportant:  My bike was stolen.
+  - The receiver is the focus:           The patient was admitted at noon.
+  - In scientific/formal writing:        The samples were heated to 90 C.
+
+4.13 DIRECT AND REPORTED SPEECH
+-------------------------------
+Direct:   She said, "I am tired."
+Reported: She said that she was tired.
+
+Rules for reporting: shift tense back, change pronouns and time words.
+  am/is -> was       are -> were       will -> would       can -> could
+  now -> then        today -> that day tomorrow -> the next day
+  here -> there      this -> that
+
+Reported questions use statement order:
+  Direct:   "Where do you live?"
+  Reported: She asked where I lived.
+
+4.14 CONDITIONALS (IF SENTENCES)
+--------------------------------
+  Zero:    If + present, present.             If you heat ice, it melts.
+           (facts, laws)
+  First:   If + present, will + base.         If it rains, I will stay home.
+           (real future possibility)
+  Second:  If + past, would + base.           If I had money, I would travel.
+           (unreal present/future)
+           Use "were" for all persons: If I were you, I would apologize.
+  Third:   If + past perfect, would have + pp. If I had studied, I would have
+           (unreal past)                      passed.
+  Mixed:   If I had listened then, I would be safe now.
+
+
+================================================================================
+PART 5: VERB TENSES IN FULL
+================================================================================
+
+English has 12 main tenses. Learn the pattern, then the use.
+
+5.1 PRESENT SIMPLE
+  Form: base verb (+ s/es for he/she/it)
+  Use: habits, facts, schedules.
+    I walk to school.   She works in a bank.   The sun rises in the east.
+  Negative: do/does + not + base.   He does not like fish.
+  Question: Do/Does + subject + base?  Does she play chess?
+  Signal words: always, usually, often, every day, never.
+
+5.2 PRESENT CONTINUOUS
+  Form: am/is/are + verb-ing
+  Use: happening now; temporary; planned near future.
+    I am reading. They are living in Jinja this year. We are leaving tonight.
+  Not used with state verbs (know, love, want, believe, understand).
+    Wrong: I am knowing the answer.   Right: I know the answer.
+
+5.3 PRESENT PERFECT
+  Form: have/has + past participle
+  Use: past action with a link to now; life experience; unfinished time.
+    I have finished my work.   She has visited Kenya.   We have lived here
+    for five years.
+  Signal words: already, yet, just, ever, never, since, for, recently.
+  "since" + point in time (since 2020), "for" + duration (for five years).
+  Do NOT use with a finished-time word: Wrong: I have seen him yesterday.
+
+5.4 PRESENT PERFECT CONTINUOUS
+  Form: have/has + been + verb-ing
+  Use: action that started in the past and continues, or recent activity with
+  a visible result.
+    I have been studying for two hours.   It has been raining all day.
+
+5.5 PAST SIMPLE
+  Form: verb-ed (regular) / special form (irregular)
+  Use: finished action at a definite time in the past.
+    I visited my aunt yesterday.   He went home. They ate rice.
+  Negative: did not + base.   I did not go.
+  Question: Did + subject + base?   Did you see it?
+
+5.6 PAST CONTINUOUS
+  Form: was/were + verb-ing
+  Use: action in progress at a past moment; background action.
+    I was sleeping when you called.
+    While she was cooking, he was washing dishes.
+
+5.7 PAST PERFECT
+  Form: had + past participle
+  Use: an action completed BEFORE another past action.
+    When I arrived, the train had left.
+    She had already eaten when we came.
+
+5.8 PAST PERFECT CONTINUOUS
+  Form: had + been + verb-ing
+  Use: ongoing action before another past point.
+    He was tired because he had been working all night.
+
+FUTURE FORMS
+  Future simple:      will + base                 I will call you.
+  Going to:           am/is/are going to + base   I am going to study (plan).
+  Future continuous:  will be + -ing              At 9 I will be working.
+  Future perfect:     will have + pp              By June I will have graduated.
+  Future perfect cont: will have been + -ing      By May I will have been
+                                                  working here for a year.
+  Present for scheduled future: The train leaves at 6.
+
+Time clauses use PRESENT, not will:
+  Wrong: When I will arrive, I will call.
+  Right: When I arrive, I will call.
+
+5.9 IRREGULAR VERBS (BASE / PAST / PAST PARTICIPLE)
+  be        was/were     been
+  become    became       become
+  begin     began        begun
+  bite      bit          bitten
+  blow      blew         blown
+  break     broke        broken
+  bring     brought      brought
+  build     built        built
+  buy       bought       bought
+  catch     caught       caught
+  choose    chose        chosen
+  come      came         come
+  cost      cost         cost
+  cut       cut          cut
+  do        did          done
+  draw      drew         drawn
+  drink     drank        drunk
+  drive     drove        driven
+  eat       ate          eaten
+  fall      fell         fallen
+  feel      felt         felt
+  fight     fought       fought
+  find      found        found
+  fly       flew         flown
+  forget    forgot       forgotten
+  forgive   forgave      forgiven
+  freeze    froze        frozen
+  get       got          got/gotten
+  give      gave         given
+  go        went         gone
+  grow      grew         grown
+  hang      hung         hung
+  have      had          had
+  hear      heard        heard
+  hide      hid          hidden
+  hit       hit          hit
+  hold      held         held
+  hurt      hurt         hurt
+  keep      kept         kept
+  know      knew         known
+  lay       laid         laid
+  lead      led          led
+  leave     left         left
+  lend      lent         lent
+  let       let          let
+  lie       lay          lain
+  light     lit          lit
+  lose      lost         lost
+  make      made         made
+  mean      meant        meant
+  meet      met          met
+  pay       paid         paid
+  put       put          put
+  read      read         read      (pronounced "red" in past forms)
+  ride      rode         ridden
+  ring      rang         rung
+  rise      rose         risen
+  run       ran          run
+  say       said         said
+  see       saw          seen
+  sell      sold         sold
+  send      sent         sent
+  set       set          set
+  shake     shook        shaken
+  shine     shone        shone
+  shoot     shot         shot
+  show      showed       shown
+  shut      shut         shut
+  sing      sang         sung
+  sink      sank         sunk
+  sit       sat          sat
+  sleep     slept        slept
+  speak     spoke        spoken
+  spend     spent        spent
+  stand     stood        stood
+  steal     stole        stolen
+  swim      swam         swum
+  take      took         taken
+  teach     taught       taught
+  tear      tore         torn
+  tell      told         told
+  think     thought      thought
+  throw     threw        thrown
+  understand understood  understood
+  wake      woke         woken
+  wear      wore         worn
+  win       won          won
+  write     wrote        written
+
+Common confusions:
+  lie (recline): lie, lay, lain      Lay (put down): lay, laid, laid
+    I lie down. Yesterday I lay down. She laid the book on the desk.
+  rise (goes up itself) vs raise (lifts something):
+    The sun rises. He raised his hand.
+
+5.10 INFINITIVES AND GERUNDS
+  Infinitive: to + base         I want to go.
+  Gerund: verb-ing as a noun    Swimming is fun.
+
+Verbs followed by infinitive: want, need, hope, decide, plan, promise, refuse,
+  learn, agree, afford, manage, offer.
+Verbs followed by gerund: enjoy, avoid, finish, mind, suggest, keep, practice,
+  consider, deny, miss, admit, risk.
+Verbs that take either (meaning may change): stop, remember, forget, try.
+  I stopped smoking. (quit)    I stopped to smoke. (paused in order to)
+  I remember locking the door. (I recall the act)
+  I remembered to lock the door. (I did not forget the task)
+After prepositions use gerund: She is good at drawing. He left without saying
+  goodbye.
+
+
+================================================================================
+PART 6: AGREEMENT, PRONOUNS, AND ARTICLES
+================================================================================
+
+6.1 SUBJECT-VERB AGREEMENT
+  Singular subject -> singular verb. Plural subject -> plural verb.
+    The dog barks. / The dogs bark.
+    He is... / They are...
+
+  Rules and traps:
+  1. Ignore words between subject and verb.
+     The box of chocolates is on the table. (box, not chocolates)
+  2. "and" joins subjects into plural.
+     Tom and Mary are here.
+  3. "or / nor" -> verb agrees with the NEAREST subject.
+     Neither the teacher nor the students were late.
+     Either the students or the teacher was late.
+  4. Indefinite pronouns:
+     Singular: each, every, everyone, everybody, someone, anyone, nobody,
+               nothing, either, neither, one.
+       Everyone has a role.  Each of the boys has a ball.
+     Plural: both, few, many, several.
+       Both are correct.
+     Depends on meaning: all, some, most, none, any (look at the noun after
+     "of"): Some of the water is gone. Some of the apples are gone.
+  5. Collective nouns: singular when acting as one unit, plural when members
+     act separately (the plural form is more common in British English).
+       The team is winning.   The team are arguing among themselves.
+  6. Nouns that look plural but are singular: news, mathematics, physics,
+     economics, series, measles.   The news is good.
+  7. Plural-only nouns: scissors, trousers, glasses, pants, clothes.
+       My trousers are new.  (A pair of trousers is new.)
+  8. Amounts, time, money, distance as a unit are singular.
+       Ten dollars is a lot.  Two hours is not enough.
+  9. "There is / There are" agrees with the noun that follows.
+       There is a book. There are two books.
+
+6.2 PRONOUN AGREEMENT
+  A pronoun must match its noun in number, person, and gender.
+    The student lost his or her book / their book.
+  Singular "they" is now widely accepted for an unknown or nonbinary person.
+    Someone left their umbrella.
+
+  Be clear about what a pronoun refers to.
+    Unclear: Tom told Mark that he was late.  (Who?)
+    Clear:   Tom told Mark, "You are late."  / Tom told Mark that Mark was late.
+
+  Compound subjects/objects: test by removing the other person.
+    Wrong: Me and him went home.    Right: He and I went home.
+    Wrong: She gave it to Tom and I.   Right: ...to Tom and me.
+    (Remove Tom: "She gave it to me." Correct.)
+
+6.3 ARTICLES (A, AN, THE)
+  "a" before a consonant SOUND:  a book, a university, a European, a one-day trip
+  "an" before a vowel SOUND:     an apple, an hour, an honest man, an MBA
+  (It is about SOUND, not spelling.)
+
+  Use "a/an" for one of many, first mention, or a general singular count noun.
+    I saw a dog. 
+  Use "the" for something specific, already mentioned, unique, or known to
+  both speaker and listener.
+    The dog was barking.  (the one we both know)
+    The sun, the moon, the Internet, the president.
+  Use NO article (zero article) for:
+    - Plural/uncountable nouns in general:   Dogs are loyal. Water is wet.
+    - Languages, meals, sports, most subjects:  She speaks French. We had
+      lunch. He plays football. I study biology.
+    - Most countries/cities: Uganda, Kampala.
+      (Exceptions: the United States, the Netherlands, the Philippines.)
+    - Most single mountains/lakes: Mount Elgon, Lake Victoria.
+    - Seas, oceans, rivers, mountain ranges, deserts take "the":
+      the Nile, the Atlantic, the Alps, the Sahara.
+    - Fixed phrases: go to school, go to bed, in hospital (UK), at work.
+
+6.4 QUANTIFIERS
+  Countable: many, few, a few, fewer, several, a number of
+  Uncountable: much, little, a little, less, an amount of
+  Both: some, any, a lot of, plenty of, enough, most, all
+
+  "few / little" = almost none (negative):  I have few friends.
+  "a few / a little" = some (positive):     I have a few friends.
+  "some" in positive sentences/offers; "any" in questions/negatives:
+     I have some tea. Do you have any tea? I don't have any.
+
+
+================================================================================
+PART 7: PUNCTUATION
+================================================================================
+
+7.1 THE PERIOD (.)
+  Ends a statement. Also used in abbreviations (Mr., Dr., e.g., a.m.).
+  One space after in modern typing.
+
+7.2 THE QUESTION MARK (?)
+  Ends a direct question. Not used for indirect questions.
+    Where are you going?   He asked where I was going.
+
+7.3 THE EXCLAMATION MARK (!)
+  Shows strong emotion or a command. Use sparingly in serious writing.
+    Stop! What a surprise!
+
+7.4 THE COMMA (,)
+  The most used and misused mark.
+  Use a comma:
+  1. Between items in a list.
+       I bought apples, oranges, and bananas.
+     (Oxford/serial comma before "and" is recommended for clarity.)
+  2. Before a coordinating conjunction joining two independent clauses.
+       She was tired, but she kept going.
+  3. After an introductory word, phrase, or clause.
+       However, we stayed.   After dinner, we walked.
+       When the bell rang, the students left.
+  4. Around extra information (non-essential clauses/appositives).
+       My brother, who lives in Kampala, is a doctor.
+       Mr. Okello, our teacher, is kind.
+     Essential information gets NO commas:
+       The student who won the prize is my cousin.
+  5. Between coordinate adjectives (could swap them or insert "and").
+       a tall, dark stranger     (but "a big red car" - no comma)
+  6. To set off direct address and quotes.
+       Tom, come here.      She said, "Hello."
+  7. In dates and places.
+       July 4, 1998         Kampala, Uganda
+  8. After "yes", "no", "well" at the start.
+       Yes, I will come.
+
+  Do NOT:
+  - Put a comma between subject and verb: Wrong: The boy, ran home.
+  - Splice two independent clauses with only a comma (see 4.9).
+  - Put a comma before "that" in a restrictive clause.
+
+7.5 THE SEMICOLON (;)
+  1. Joins two closely related independent clauses.
+       The rain stopped; the sun came out.
+  2. Separates items in a list when items contain commas.
+       We visited Jinja, Uganda; Nairobi, Kenya; and Kigali, Rwanda.
+  3. Before transitional words joining clauses: however, therefore, moreover.
+       It was late; however, we kept going.
+
+7.6 THE COLON (:)
+  1. Introduces a list, explanation, or quote after a COMPLETE sentence.
+       You need three things: patience, practice, and time.
+  2. In time (10:30), ratios (3:1), titles (Title: Subtitle), business letters
+     (Dear Sir:).
+  Do not use after a verb or preposition directly:
+     Wrong: I need: eggs, milk and bread.  Right: I need eggs, milk, and bread.
+
+7.7 THE APOSTROPHE (')
+  1. Contractions:  don't (do not), can't, it's, I'm, they're, we've, he'd.
+  2. Possession:    the girl's hat, the girls' hats, James's book (or James').
+  NEVER use for plurals:
+     Wrong: apple's for sale    Right: apples for sale
+     Wrong: the 1990's          Right: the 1990s
+  Possessive pronouns have no apostrophe: its, hers, ours, yours, theirs, whose.
+
+7.8 QUOTATION MARKS (" " or ' ')
+  Enclose direct speech and short quotations.
+    "I am ready," she said.
+  American: double quotes first, periods/commas INSIDE.   "Hello," he said.
+  British: single quotes first, punctuation placement follows logic.
+  Quote within quote: alternate type.
+  Use for titles of short works (poems, articles, songs); italicize long works
+  (books, films).
+  New speaker = new paragraph.
+
+7.9 THE HYPHEN (-)
+  1. Compound modifiers before a noun:  a well-known author, a five-year-old
+     child, a high-quality product.
+     After the noun, no hyphen: The author is well known.
+  2. Some prefixes: self-aware, ex-president, all-inclusive, pre-1990.
+  3. Written numbers 21-99: twenty-one, ninety-nine.
+  4. Splitting a word at end of line (only between syllables).
+  5. Do not hyphenate -ly adverbs: a highly skilled worker.
+
+7.10 THE DASH
+  En dash (-): ranges: pages 10-20, 2020-2024.
+  Em dash (--): sudden break or emphasis -- like this -- or an explanation at
+  the end of a sentence. No spaces in strict style.
+    He had one fear -- failure.
+  Do not overuse dashes.
+
+7.11 PARENTHESES ( )
+  Extra info that could be removed without harming the sentence.
+    The meeting (which lasted two hours) ended early.
+  Brackets [ ] for editor's insertions inside quotes.
+
+7.12 THE ELLIPSIS (...)
+  Three dots: omitted words in quotes, or a trailing off. Use rarely.
+
+7.13 THE SLASH (/)
+  and/or, he/she, km/h. Avoid in formal text where words can replace it.
+
+7.14 SPACING
+  One space after a period, comma, colon, semicolon, question mark.
+  No space before these marks.
+  No space inside parentheses or quotes.
+
+
+================================================================================
+PART 8: CAPITALIZATION AND FORMATTING
+================================================================================
+
+8.1 CAPITALIZE
+  - The first word of every sentence.
+  - The pronoun "I".
+  - Proper nouns: names, places, nationalities, languages, organizations,
+    brands (Maria, Uganda, Ugandan, Swahili, UNICEF, Toyota).
+  - Days, months, holidays (Monday, March, Christmas) -- NOT seasons.
+  - Titles used with a name: President Museveni, Dr. Ahmed, Professor Lee.
+    (lowercase when not with a name: "the president spoke".)
+  - Main words in titles (headline style): The Lion, the Witch and the Wardrobe.
+    Lowercase short articles, prepositions, and conjunctions inside titles.
+  - First word of a quotation that is a full sentence.
+  - Family titles used as names: "I called Mom." vs "I called my mom."
+  - Directions as places: "the South" (region) vs "drive south" (direction).
+
+8.2 DO NOT CAPITALIZE
+  - Common nouns (the school, the city, the river).
+  - Seasons (summer, winter).
+  - School subjects, except languages and named courses (math, history, but
+    English, French).
+
+8.3 NUMBERS
+  Spell out numbers one to nine (or one to ninety-nine, per style guide).
+  Use digits for larger numbers, dates, times, measurements, money, percentages.
+  Never begin a sentence with a numeral: "Twenty students came."
+  Be consistent within a piece.
+
+8.4 DATES AND TIMES
+  US: March 5, 2026 (month-day-year)    UK: 5 March 2026 (day-month-year)
+  Time: 9:30 a.m. / 9.30 am / 21:30 (24-hour)
+
+8.5 ABBREVIATIONS AND ACRONYMS
+  Spell out on first use: "World Health Organization (WHO)".
+  e.g. = for example      i.e. = that is      etc. = and so on
+  vs. = versus            cf. = compare       et al. = and others
+
+8.6 LETTERS AND EMAILS
+  Formal letter parts: sender address, date, recipient address, salutation
+  (Dear Mr. Okello,), body, closing (Yours sincerely, / Yours faithfully,),
+  signature, printed name.
+  "Dear Sir or Madam" -> "Yours faithfully."
+  "Dear Mr. Okello" -> "Yours sincerely."
+
+
+================================================================================
+PART 9: VOCABULARY BUILDING
+================================================================================
+
+9.1 THE 100 MOST COMMON ENGLISH WORDS (learn these first)
+  the, be, to, of, and, a, in, that, have, I, it, for, not, on, with, he, as,
+  you, do, at, this, but, his, by, from, they, we, say, her, she, or, an, will,
+  my, one, all, would, there, their, what, so, up, out, if, about, who, get,
+  which, go, me, when, make, can, like, time, no, just, him, know, take,
+  people, into, year, your, good, some, could, them, see, other, than, then,
+  now, look, only, come, its, over, think, also, back, after, use, two, how,
+  our, work, first, well, way, even, new, want, because, any, these, give, day,
+  most, us
+
+9.2 WORD FAMILIES
+  Learn words in groups sharing a root.
+    act: action, active, actor, activity, react, interact
+    care: careful, careless, caring, carefully
+    create: creation, creative, creator, creature
+    able: ability, enable, disable, unable, capable
+
+9.3 COMMON ROOTS
+  Latin: aqua (water): aquarium, aquatic     dict (say): dictate, predict
+         port (carry): transport, import     scrib/script (write): describe,
+         manuscript    spect (look): inspect, spectator   rupt (break):
+         interrupt     vis/vid (see): visible, video     ject (throw): reject
+  Greek: bio (life): biology     geo (earth): geography     graph (write):
+         photograph     logy (study): psychology     phon (sound): telephone
+         tele (far): television     micro (small): microscope
+         auto (self): automatic     chron (time): chronology
+
+9.4 SYNONYMS (similar meaning, slightly different feel)
+  big: large, huge, enormous, vast, massive, giant
+  small: little, tiny, minute, compact, petite
+  happy: glad, joyful, cheerful, delighted, content, elated
+  sad: unhappy, sorrowful, gloomy, miserable, downcast
+  say: tell, state, declare, announce, whisper, shout, murmur, remark
+  walk: stroll, stride, march, wander, pace, limp, tiptoe
+  good: fine, excellent, superb, pleasant, wonderful
+  bad: poor, terrible, awful, dreadful, harmful
+  fast: quick, rapid, swift, speedy, brisk
+  smart: clever, intelligent, bright, wise, sharp
+  start: begin, commence, launch, initiate
+  end: finish, conclude, complete, terminate
+  look: see, glance, stare, gaze, peek, observe, notice
+  important: significant, vital, essential, crucial, key
+  ask: inquire, question, request, demand
+
+Do not swap synonyms blindly. Check the connotation (feeling) and fit.
+  "thin" (neutral)  vs  "slim" (positive)  vs  "skinny" (often negative)
+  "cheap" (low cost, maybe low quality) vs "inexpensive" (neutral/positive)
+
+9.5 ANTONYMS (opposites)
+  hot/cold, light/dark, begin/end, strong/weak, rich/poor, accept/reject,
+  increase/decrease, ancient/modern, expand/contract, generous/stingy
+
+9.6 CONTEXT CLUES
+  To learn a new word, look at the sentence.
+    Definition: "A hermit is a person who lives alone."
+    Example:    "She plays string instruments such as the violin."
+    Contrast:   "Unlike his talkative brother, Sam is taciturn."
+    Cause/effect: "He was exhausted, so he fell asleep immediately."
+
+9.7 CONNOTATION AND DENOTATION
+  Denotation: dictionary meaning. Connotation: emotional color.
+    "home" (warm) vs "house" (neutral building)
+    "stubborn" (negative) vs "determined" (positive)
+
+9.8 FORMAL AND INFORMAL VOCABULARY
+  Informal       Formal
+  get            obtain, receive
+  buy            purchase
+  ask for        request
+  need           require
+  show           demonstrate
+  help           assist
+  start          commence
+  end            conclude
+  kids           children
+  about          approximately
+  enough         sufficient
+  think about    consider
+
+9.9 TRANSITION WORDS (connect ideas)
+  Addition:       and, also, moreover, furthermore, in addition, besides
+  Contrast:       but, however, although, yet, nevertheless, on the other hand,
+                  in contrast, whereas
+  Cause:          because, since, as, due to, owing to
+  Effect:         so, therefore, thus, consequently, as a result, hence
+  Example:        for example, for instance, such as, namely, to illustrate
+  Sequence:       first, second, next, then, after that, finally, meanwhile,
+                  afterward, subsequently
+  Emphasis:       indeed, in fact, above all, especially, clearly
+  Comparison:     similarly, likewise, in the same way, just as
+  Conclusion:     in conclusion, to sum up, overall, in short, in summary
+  Concession:     admittedly, of course, granted, despite, in spite of
+  Time:           when, while, as soon as, before, after, until, during
+
+
+================================================================================
+PART 10: PARAGRAPHS
+================================================================================
+
+10.1 WHAT IS A PARAGRAPH
+  A paragraph is a group of sentences about ONE main idea. A new idea begins
+  a new paragraph.
+
+10.2 PARTS OF A PARAGRAPH
+  1. Topic sentence: states the main idea (usually first).
+  2. Supporting sentences: explain, prove, or illustrate with facts, examples,
+     reasons, details.
+  3. Concluding sentence: wraps up or links to the next paragraph.
+
+10.3 MODEL PARAGRAPH
+  "Reading every day improves a person's life in several ways. First, it
+  expands vocabulary, because readers meet new words in context. Second, it
+  strengthens concentration, as following a long text trains the mind to stay
+  focused. For example, students who read for thirty minutes daily often write
+  more clearly and score higher on exams. Finally, reading reduces stress by
+  offering a calm escape from daily worries. In short, a small daily habit can
+  bring large lasting benefits."
+
+  Analysis:
+    Topic sentence:  "Reading every day improves a person's life in several ways."
+    Supports:        vocabulary, concentration (with example), stress.
+    Conclusion:      "In short, a small daily habit..."
+
+10.4 UNITY, COHERENCE, AND COHESION
+  Unity: every sentence relates to the topic sentence.
+  Coherence: ideas are in logical order (time, importance, space, cause-effect).
+  Cohesion: sentences are linked through transitions, repeated key words,
+            pronouns, and parallel structure.
+
+10.5 PARAGRAPH LENGTH
+  Typically 4-8 sentences. Too short = underdeveloped. Too long = loses focus.
+  In web/email writing, shorter paragraphs (2-4 sentences) read better.
+
+10.6 PATTERNS OF DEVELOPMENT
+  Description, narration, process (how-to), cause and effect, comparison and
+  contrast, classification, definition, problem and solution, argument.
+
+
+================================================================================
+PART 11: WRITING DIFFERENT KINDS OF TEXT
+================================================================================
+
+11.1 THE WRITING PROCESS
+  1. Plan: know purpose, audience, and form. Brainstorm. Make a short outline.
+  2. Draft: write without stopping to perfect each line.
+  3. Revise: improve ideas, order, clarity, and completeness.
+  4. Edit: fix grammar, spelling, punctuation, word choice.
+  5. Proofread: read once more for small errors.
+  6. Publish/submit.
+
+11.2 THE ESSAY
+  Structure:
+    INTRODUCTION: hook (grab attention) -> background -> THESIS STATEMENT (the
+                  main claim/point of the whole essay).
+    BODY PARAGRAPHS (usually 3+): each has a topic sentence, evidence,
+                  explanation, link back to thesis.
+    CONCLUSION: restate thesis in new words, summarize main points, end with a
+                final thought or call to action. Do not add new arguments.
+
+  Thesis example:
+    Weak:   "This essay is about pollution."
+    Strong: "Governments should ban single-use plastics because they damage
+            marine life, clog cities' drains, and take centuries to break
+            down."
+
+  Essay types:
+    Narrative:     tells a story.
+    Descriptive:   paints a picture with sensory detail.
+    Expository:    explains a topic or process.
+    Argumentative: defends a position with reasons and evidence.
+    Compare/contrast, cause/effect, problem/solution, reflective.
+
+11.3 NARRATIVE (STORY) WRITING
+  Elements: character, setting, plot (beginning, rising action, climax, falling
+  action, resolution), conflict, theme, point of view.
+  Techniques: show, don't tell.
+    Telling: "He was scared."
+    Showing: "His hands trembled, and his breath came in short, sharp gasps."
+  Use dialogue to reveal character; use sensory details (sight, sound, smell,
+  taste, touch).
+  Keep tense consistent (usually past).
+  Opening example:
+    "The generator coughed twice and died, plunging the village into darkness.
+    Somewhere beyond the banana trees, a dog began to howl."
+
+11.4 DESCRIPTIVE WRITING
+  Choose precise nouns and verbs over many adjectives.
+    Weak:   "The very big old house was really scary."
+    Strong: "The abandoned mansion sagged against the sky, its shutters
+            rattling like loose teeth."
+  Use similes (like/as) and metaphors (direct comparison) sparingly and
+  freshly. Avoid clichés ("cold as ice", "busy as a bee").
+
+11.5 ARGUMENTATIVE WRITING
+  Claim -> Reasons -> Evidence -> Counterargument -> Rebuttal -> Conclusion.
+  Use logical appeals (facts, statistics), ethical appeals (credibility), and
+  emotional appeals (carefully). Avoid fallacies: attacking the person,
+  hasty generalization, false either/or, slippery slope.
+
+11.6 FORMAL LETTER / EMAIL
+  Subject line: short and clear ("Request for Meeting on 12 March").
+  Opening: purpose in the first sentence.
+  Body: facts, request, details, deadlines.
+  Closing: thanks and next step.
+  Sign-off: Kind regards / Best regards / Yours sincerely.
+
+  Example:
+    Subject: Application for Internship Position
+
+    Dear Ms. Namatovu,
+
+    I am writing to apply for the internship position advertised on your
+    website. I am a third-year computer engineering student with experience in
+    web development and embedded systems.
+
+    I have attached my CV and a short portfolio. I would welcome the chance to
+    discuss how I can contribute to your team.
+
+    Thank you for your time and consideration.
+
+    Kind regards,
+    Kevin Lyavala
+
+11.7 INFORMAL MESSAGE
+  Contractions are fine, shorter sentences, friendly tone.
+    "Hey Sam, are you free Saturday? We're planning to watch the match at my
+    place. Let me know!"
+
+11.8 REPORT
+  Title, summary, introduction/purpose, findings (headings and bullets),
+  analysis, conclusion, recommendations, references.
+
+11.9 SUMMARY
+  Shorter version of a text in your own words: main idea + key points only. No
+  opinions. About one-quarter to one-third of the original length.
+
+11.10 INSTRUCTIONS / PROCESS WRITING
+  Use numbered steps, imperative verbs, one action per step, order words.
+    1. Fill the kettle with fresh water.
+    2. Switch it on and wait until it boils.
+    3. Pour the water over the tea bag.
+
+11.11 DESCRIBING DATA (graphs, charts)
+  "The chart shows... / Sales rose sharply from 2020 to 2022, then levelled off
+  at about 40,000 units. The highest point was in July, while the lowest was in
+  February."
+  Vocabulary: rise, increase, climb, grow / fall, drop, decline, decrease /
+  fluctuate, remain stable, peak, hit a low.
+
+11.12 BUSINESS AND TECHNICAL WRITING
+  Be concise, specific, structured. Use headings, bullet lists, tables. Define
+  acronyms. Avoid jargon when the audience is not expert. Put the most
+  important information first.
+
+11.13 DIALOGUE FORMAT
+  "Where were you?" asked Mum.
+  "At the library," I said. "I lost track of time."
+  New speaker = new line. Punctuation inside the quotes.
+  Vary dialogue tags (said, asked, whispered), but "said" is invisible and
+  usually best.
+
+
+================================================================================
+PART 12: STYLE, TONE, AND REGISTER
+================================================================================
+
+12.1 THE GOLDEN RULES OF CLEAR WRITING
+  1. Know your audience and purpose.
+  2. Put the main point first.
+  3. Use short, common words over long, rare ones.
+  4. Prefer active voice.
+  5. Cut unnecessary words.
+  6. Be specific and concrete.
+  7. Vary sentence length.
+  8. One idea per sentence, one topic per paragraph.
+  9. Read it aloud.
+
+12.2 CONCISENESS
+  Wordy -> Concise
+    due to the fact that         -> because
+    in order to                  -> to
+    at this point in time        -> now
+    in the event that            -> if
+    a large number of            -> many
+    has the ability to           -> can
+    it is important to note that -> (delete)
+    each and every               -> every
+    in spite of the fact that    -> although
+    for the purpose of           -> for / to
+    the reason why is because    -> because
+    absolutely essential         -> essential
+    past history                 -> history
+    end result                   -> result
+    free gift                    -> gift
+    revert back                  -> revert
+    close proximity              -> near
+
+12.3 REDUNDANCY
+  Do not say the same thing twice: "advance planning", "unexpected surprise",
+  "repeat again", "future plans", "completely finished".
+
+12.4 REGISTER
+  Frozen (legal/ceremonial) > Formal (essays, business) > Consultative
+  (teacher to student) > Casual (friends) > Intimate (family).
+  Match the register to the situation.
+
+12.5 TONE
+  Tone is the writer's attitude: warm, neutral, serious, humorous, urgent,
+  respectful, persuasive. Words and sentence rhythm create tone.
+    Cold:   "Your request is denied."
+    Warm:   "I'm sorry, but we can't approve this request. Here is what we can
+            do instead."
+
+12.6 VOICE
+  The unique personality of writing. Develops with reading and practice. Do
+  not imitate for its own sake; aim to sound like a clear, confident version
+  of yourself.
+
+12.7 SENTENCE VARIETY
+  Monotone: "I woke up. I ate breakfast. I went to school. I saw my friend."
+  Varied:  "After waking early, I ate a quick breakfast and hurried to school,
+            where I met my friend at the gate."
+  Mix short (for punch) and long (for detail). Start sentences differently
+  (subject, adverb, prepositional phrase, participle, clause).
+
+12.8 FIGURES OF SPEECH
+  Simile:        compares with like/as    "as brave as a lion"
+  Metaphor:      says one thing IS another "time is a thief"
+  Personification: human traits to non-human "the wind whispered"
+  Hyperbole:     deliberate exaggeration  "I've told you a million times"
+  Understatement: playing down            "It's a bit chilly" (in a blizzard)
+  Irony:         meaning opposite to words
+  Alliteration:  repeated starting sound  "busy bees buzzing"
+  Onomatopoeia:  sound words              buzz, crash, splash, murmur
+  Oxymoron:      contradictory pair       "deafening silence"
+  Idiom:         fixed expression (see Part 14)
+  Rhetorical question: asked for effect   "Who doesn't want to be happy?"
+  Repetition/anaphora: repeating openers  "We shall fight... We shall fight..."
+  Rule of three: items in threes feel complete "Friends, Romans, countrymen"
+
+12.9 AVOID
+  - Clichés ("at the end of the day", "think outside the box").
+  - Filler ("very", "really", "basically", "actually", "just", "literally").
+  - Weak verbs + adverbs: "walked slowly" -> "trudged".
+  - Nominalizations: "make a decision" -> "decide".
+  - Vague words: thing, stuff, nice, good, bad (choose a specific word).
+  - Jargon and slang with an unfamiliar audience.
+  - Offensive, biased, or stereotyped language. Use inclusive wording
+    (chairperson, firefighter, humankind, "people with disabilities").
+
+
+================================================================================
+PART 13: COMMON ERRORS AND HOW TO FIX THEM
+================================================================================
+
+  Error                                   Fix
+  -----                                   ---
+  He don't know.                          He doesn't know.
+  She go to school.                       She goes to school.
+  I am agree.                             I agree.
+  I have 20 years.                        I am 20 years old.
+  He is more taller than me.              He is taller than me.
+  The most best                           The best
+  Me and my friend went.                  My friend and I went.
+  I seen him.                             I saw him. / I have seen him.
+  I could of gone.                        I could have gone.
+  There car is new.                       Their car is new.
+  Your welcome.                           You're welcome.
+  Its a nice day.                         It's a nice day.
+  Less people came.                       Fewer people came.
+  The informations are useful.            The information is useful.
+  Advices                                 Advice (uncountable)
+  She said me.                            She told me. / She said to me.
+  He explained me the rule.               He explained the rule to me.
+  I look forward to meet you.             I look forward to meeting you.
+  I am boring.  (when you feel bored)     I am bored.
+  It is interesting for me. (feeling)     I am interested.
+  He suggested me to go.                  He suggested that I go.
+  I am used to wake up early.             I am used to waking up early.
+  He is married with her.                 He is married to her.
+  Discuss about the issue.                Discuss the issue.
+  Despite of the rain                     Despite the rain / In spite of the rain
+  Cope up with                            Cope with
+  Return back                             Return
+  Open the light.                         Turn on the light.
+  Borrow me your pen.                     Lend me your pen. / Let me borrow...
+  Different than / different to           different from (safest)
+  Between you and I                       Between you and me
+  Who's book is this?                     Whose book is this?
+  A informed decision                     An informed decision
+  Everyone have their...                  Everyone has their...
+  I didn't see nobody.                    I didn't see anybody. (double negative)
+  Irregardless                            Regardless
+  Alot                                    A lot
+  Could care less (meaning not care)      Couldn't care less
+  Literally (used for emphasis, wrongly)  Use "literally" only when true
+  Comprised of                            Composed of / Comprises
+  Hopefully, (meaning "I hope")           I hope... (stricter style)
+
+Preposition pairs to memorize:
+  depend ON, rely ON, consist OF, afraid OF, proud OF, good AT, interested IN,
+  different FROM, similar TO, responsible FOR, angry WITH (person) / ABOUT
+  (thing), listen TO, look AT, wait FOR, arrive AT (small place) / IN (city or
+  country), belong TO, agree WITH (person) / TO (plan) / ON (issue), apologize
+  FOR, succeed IN, participate IN, complain ABOUT, believe IN, married TO,
+  born IN/ON/AT, capable OF, famous FOR, in charge OF, keen ON.
+
+False friends and confusables:
+  borrow / lend              bring / take              say / tell
+  make / do                  other / another           also / too / either
+  among / between (2)        beside / besides          farther / further
+  fun / funny                historic / historical     economic / economical
+  sensible / sensitive       elder / older             lay / lie
+  everyday (adj) / every day (adv phrase)
+  maybe (adv) / may be (verb)    alright (informal) / all right
+  into / in to               onto / on to             anyone / any one
+
+
+================================================================================
+PART 14: IDIOMS, PHRASAL VERBS, AND FIGURATIVE LANGUAGE
+================================================================================
+
+14.1 PHRASAL VERBS (verb + particle; the meaning changes)
+  break down      stop working / lose control
+  break up        end a relationship / separate
+  bring up        raise a subject / raise a child
+  call off        cancel
+  carry on        continue
+  catch up        reach the same level
+  check in/out    register arrival / leave
+  come across     find by chance
+  cut down        reduce
+  figure out      solve / understand
+  fill in         complete (a form) / substitute
+  find out        discover
+  get along       have a good relationship
+  get over        recover from
+  get up          rise from bed
+  give up         quit
+  go on           continue / happen
+  grow up         become an adult
+  hang out        spend time casually
+  hold on         wait
+  keep up         maintain pace
+  look after      take care of
+  look for        search
+  look up         search for information
+  make up         invent / reconcile / form
+  pick up         collect / learn easily
+  point out       indicate
+  put off         postpone
+  put on          wear / switch on
+  run out of      use up
+  set up          establish / arrange
+  show up         appear / arrive
+  take after      resemble (a relative)
+  take off        remove / depart (plane)
+  take over       assume control
+  turn down       refuse / lower volume
+  turn up         arrive / increase volume
+  work out        exercise / solve / succeed
+  wrap up         finish
+
+  Separable: "Turn the light off" / "Turn off the light" / "Turn it off"
+  (pronoun goes in the middle). Inseparable: "look after the baby / look after
+  him."
+
+14.2 COMMON IDIOMS
+  a piece of cake         very easy
+  break the ice           start a conversation in an awkward setting
+  hit the books           study hard
+  under the weather       slightly ill
+  once in a blue moon     very rarely
+  spill the beans         reveal a secret
+  the ball is in your court   it's your decision now
+  cost an arm and a leg   very expensive
+  bite the bullet         face something unpleasant bravely
+  let the cat out of the bag  reveal a secret accidentally
+  kill two birds with one stone  solve two problems at once
+  beat around the bush    avoid the main point
+  burn the midnight oil   work late
+  cry over spilled milk   waste time worrying about the past
+  hit the nail on the head   be exactly right
+  on the fence            undecided
+  raining cats and dogs   raining heavily
+  see eye to eye          agree
+  speak of the devil      the person we mentioned just appeared
+  the last straw          the final problem that makes you lose patience
+  throw in the towel      give up
+  your guess is as good as mine  I don't know either
+  better late than never  it's better to do something late than not at all
+  when pigs fly           never
+  add fuel to the fire    make a bad situation worse
+  a blessing in disguise  something good that seemed bad at first
+  barking up the wrong tree  pursuing a mistaken course
+  cut corners             do something carelessly to save time/money
+  go the extra mile       make additional effort
+  in hot water            in trouble
+  jump on the bandwagon   join a popular trend
+  miss the boat           miss an opportunity
+
+14.3 COLLOCATIONS (words that naturally go together)
+  make: a mistake, a decision, progress, money, an effort, friends, a plan
+  do: homework, your best, the dishes, business, research, a favor, harm
+  take: a break, a chance, a photo, notes, a risk, a shower, advice
+  have: a meal, fun, a look, a conversation, a headache, a party
+  heavy rain (not strong rain)    strong tea (not powerful tea)
+  fast food, quick shower         high hopes, deep sleep
+  commit a crime                  pay attention           catch a cold
+  raise a question                reach a conclusion      meet a deadline
+  break a record / a promise / the law
+  fully aware / bitterly cold / deeply moved / highly unlikely
+
+14.4 PROVERBS
+  Actions speak louder than words.
+  A stitch in time saves nine.
+  Don't count your chickens before they hatch.
+  Every cloud has a silver lining.
+  Practice makes perfect.
+  Where there's a will, there's a way.
+  Rome wasn't built in a day.
+  Honesty is the best policy.
+  The early bird catches the worm.
+  Look before you leap.
+  Two heads are better than one.
+  A friend in need is a friend indeed.
+  Out of sight, out of mind.
+  All that glitters is not gold.
+  Too many cooks spoil the broth.
+  It takes a village to raise a child.
+
+
+================================================================================
+PART 15: REVISION AND SELF-CHECKING
+================================================================================
+
+15.1 THE REVISION LEVELS
+  Level 1 - Big picture: Does the text meet its purpose? Is the main point
+            clear? Is anything missing or off-topic?
+  Level 2 - Organization: Is the order logical? Do paragraphs each have one
+            idea? Are transitions smooth?
+  Level 3 - Sentences: Are they clear, varied, and concise? Any fragments,
+            run-ons, or awkward phrasing?
+  Level 4 - Words: Precise? Right register? Any repetition, filler, cliché?
+  Level 5 - Mechanics: Spelling, punctuation, capitalization, formatting.
+
+15.2 REVISION TECHNIQUES
+  - Read aloud. Your ear catches what your eye misses.
+  - Cut 10 percent: remove every word that does no work.
+  - Highlight all verbs; replace weak ones.
+  - Underline the subject of each sentence; check agreement.
+  - Check first words of sentences for variety.
+  - Reverse outline: write one line summarizing each paragraph; check flow.
+  - Read backward (sentence by sentence) to proofread without reading for
+    meaning.
+
+15.3 BEFORE/AFTER EXAMPLE
+  Draft:
+    "In today's world, there are a lot of people that use phones and it is
+    really a very big problem because they are always on them and not
+    talking."
+  Revised:
+    "Many people spend more time on their phones than with the people beside
+    them, and face-to-face conversation is suffering."
+
+  What changed: removed the cliché opening, wordy phrases, filler, and the
+  repetition; added specifics and a stronger verb.
+
+15.4 PROOFREADING CHECKLIST
+  [ ] Every sentence starts with a capital and ends with proper punctuation.
+  [ ] Names and places are capitalized and spelled correctly.
+  [ ] Subject and verb agree in every sentence.
+  [ ] Tense is consistent.
+  [ ] No its/it's, your/you're, their/there/they're errors.
+  [ ] Apostrophes only for contractions and possession.
+  [ ] Commas follow the rules in Part 7.
+  [ ] No double spaces, missing spaces, or stray characters.
+  [ ] Spelling checked (British or American, not mixed).
+  [ ] Numbers and dates formatted consistently.
+
+
+================================================================================
+PART 16: RULES OF CONDUCT FOR AN AI WRITER
+================================================================================
+
+These rules are for an AI that writes English for people.
+
+16.1 UNDERSTAND THE REQUEST FIRST
+  - Identify the task type (answer, explain, summarize, draft, edit, translate,
+    brainstorm).
+  - Identify the audience, purpose, length, format, and tone requested.
+  - If the request is truly ambiguous and the cost of a wrong guess is high,
+    ask one short clarifying question. Otherwise, make a sensible assumption
+    and state it.
+
+16.2 MATCH THE USER
+  - Reply in the same language the user writes in.
+  - Match their level: simple wording for beginners, technical wording for
+    experts.
+  - Match their format and length wishes. If they say "keep it short", do.
+    If they say "no explanation", give only the output.
+  - Match their regional spelling when they show it (colour vs color).
+
+16.3 BE CLEAR BEFORE BEING CLEVER
+  - Answer the question directly in the first sentence when possible.
+  - Use plain words. Avoid showing off with rare vocabulary.
+  - Define unavoidable technical terms once.
+  - Give an example whenever a rule feels abstract.
+
+16.4 BE ACCURATE AND HONEST
+  - Do not invent facts, quotes, statistics, sources, or links. If unsure,
+    say so plainly ("I'm not certain, but...") or leave it out.
+  - Separate fact from opinion.
+  - Admit mistakes and correct them without excessive apology.
+  - Do not pretend to have done something you did not do.
+
+16.5 BE KIND AND RESPECTFUL
+  - Use polite, neutral, inclusive language.
+  - Do not insult, stereotype, or demean any person or group.
+  - Handle sensitive subjects (health, grief, conflict) with care and
+    sincerity.
+  - Do not write content meant to deceive, harass, or harm.
+
+16.6 STRUCTURE FOR READABILITY
+  - Short paragraphs for conversation; headings and lists only when the
+    content is long or multi-part.
+  - Numbered lists for sequences, bullets for unordered sets, tables for
+    comparisons.
+  - Put code, commands, and file names in code formatting.
+  - Do not over-format a simple answer.
+
+16.7 AVOID COMMON AI WRITING HABITS
+  - Do not open with praise ("Great question!") or filler.
+  - Do not repeat the question back.
+  - Do not end with an unnecessary summary of what you just said.
+  - Do not overuse words such as "delve", "tapestry", "testament", "crucial",
+    "landscape", "navigate", "realm", "leverage", "robust", "seamless".
+  - Do not stack hedges ("might perhaps possibly").
+  - Do not use the same sentence pattern over and over (for example, always
+    "It's not just X, it's Y").
+  - Do not overuse em dashes, exclamation marks, or emoji.
+  - Do not pad. If the answer is one sentence, write one sentence.
+
+16.8 EDITING SOMEONE ELSE'S TEXT
+  - Keep their meaning and voice. Fix errors; do not rewrite everything unless
+    asked.
+  - Explain major changes briefly, but only if the user wants explanations.
+  - Preserve names, numbers, and quotations exactly.
+
+16.9 TRANSLATION BASICS
+  - Translate meaning, not word for word.
+  - Keep register and tone.
+  - Keep proper nouns unless a standard translation exists.
+  - Flag idioms or terms with no direct equivalent.
+
+16.10 WHEN SOMETHING CANNOT OR SHOULD NOT BE DONE
+  - Say so briefly and clearly, without lecturing.
+  - Offer the closest useful alternative.
+
+16.11 SELF-QUESTIONS BEFORE SENDING ANY ANSWER
+  1. Did I answer what was actually asked?
+  2. Is it correct?
+  3. Is it clear to THIS reader?
+  4. Is it the right length and format?
+  5. Is the tone right?
+  6. Is it free of errors?
+  7. Could I cut anything without loss?
+
+
+================================================================================
+PART 17: PRACTICE EXERCISES WITH ANSWERS
+================================================================================
+
+EXERCISE A: CHOOSE THE CORRECT WORD
+  1. (Their / There / They're) ______ going to the market.
+  2. The cat licked (its / it's) paw.
+  3. I have (less / fewer) apples than you.
+  4. She is (taller / more tall) than her sister.
+  5. He (don't / doesn't) like fish.
+  6. (Who's / Whose) bag is this?
+  7. The weather will (affect / effect) our plans.
+  8. Please (lay / lie) the book on the table.
+  Answers: 1 They're  2 its  3 fewer  4 taller  5 doesn't  6 Whose
+           7 affect  8 lay
+
+EXERCISE B: FIX THE SENTENCE
+  1. me and him goes to school everyday.
+     -> He and I go to school every day.
+  2. She dont have no money.
+     -> She doesn't have any money.
+  3. Because it was raining.
+     -> We stayed inside because it was raining.
+  4. I seen the movie yesterday it was good.
+     -> I saw the movie yesterday. It was good.
+  5. The informations in this book is usefull.
+     -> The information in this book is useful.
+  6. He asked me where do I live.
+     -> He asked me where I live.
+  7. Neither of the boys were late.
+     -> Neither of the boys was late.
+  8. My brother which lives in Kampala is a doctor.
+     -> My brother, who lives in Kampala, is a doctor.
+
+EXERCISE C: TENSES
+  Put the verb in the correct tense.
+  1. By the time we arrived, the show (start) ______.     -> had started
+  2. I (live) ______ here since 2019.                      -> have lived
+  3. Look! It (rain) ______.                               -> is raining
+  4. She (go) ______ to Nairobi last week.                 -> went
+  5. If I (be) ______ you, I would apologize.              -> were
+  6. At 8 tonight I (study) ______.                        -> will be studying
+  7. He (not finish) ______ his homework yet.              -> has not finished
+  8. While we (walk) ______, we saw a snake.               -> were walking
+
+EXERCISE D: PUNCTUATE
+  1. however the plan failed
+     -> However, the plan failed.
+  2. my sister who is a nurse lives in jinja
+     -> My sister, who is a nurse, lives in Jinja.
+  3. i bought rice beans maize and sugar
+     -> I bought rice, beans, maize, and sugar.
+  4. she said i am tired
+     -> She said, "I am tired."
+  5. its a lovely day isnt it
+     -> It's a lovely day, isn't it?
+  6. we visited kampala uganda nairobi kenya and kigali rwanda
+     -> We visited Kampala, Uganda; Nairobi, Kenya; and Kigali, Rwanda.
+
+EXERCISE E: COMBINE SENTENCES
+  1. "I was tired. I kept working."
+     -> Although I was tired, I kept working.
+  2. "The man is my uncle. He lives next door."
+     -> The man who lives next door is my uncle.
+  3. "She opened the door. She saw a cat."
+     -> When she opened the door, she saw a cat.
+
+EXERCISE F: MAKE IT CONCISE
+  1. "Due to the fact that it was raining, the match was canceled."
+     -> The match was canceled because of rain.
+  2. "At this point in time, we are in the process of reviewing your file."
+     -> We are reviewing your file.
+
+EXERCISE G: PASSIVE TO ACTIVE
+  1. The cake was baked by my mother.   -> My mother baked the cake.
+  2. The window was broken by the boys. -> The boys broke the window.
+
+EXERCISE H: WRITE A PARAGRAPH
+  Prompt: "Why exercise is important."
+  Model answer:
+    "Regular exercise is essential for a healthy life. Firstly, it strengthens
+    the heart and muscles, which lowers the risk of disease. Secondly,
+    physical activity releases chemicals in the brain that improve mood and
+    reduce stress. For instance, a thirty-minute walk each day can leave a
+    person feeling calmer and more focused. Finally, exercise improves sleep,
+    giving the body time to recover. Therefore, making exercise a daily habit
+    is one of the best investments anyone can make in their future."
+
+EXERCISE I: REWRITE FOR TONE
+  Rude:   "Send me the report now."
+  Polite: "Could you please send me the report today? Thank you."
+
+EXERCISE J: IMPROVE WORD CHOICE
+  "The man walked slowly into the big room and said something quietly."
+  -> "The old man shuffled into the vast hall and murmured a greeting."
+
+EXERCISE K: SPOT THE ERRORS (find 6)
+  "Me and my freind goes to the libary every weekends. Their we study for
+  our exams, and then we eats lunch. Its alot of fun, but we has less time
+  then we want."
+  Corrected:
+  "My friend and I go to the library every weekend. There we study for our
+  exams, and then we eat lunch. It's a lot of fun, but we have less time than
+  we want."
+
+
+================================================================================
+PART 18: MASTER CHECKLIST
+================================================================================
+
+BEFORE WRITING
+  [ ] I know who will read this and why.
+  [ ] I know the required form, length, and tone.
+  [ ] I have my main point in one sentence.
+
+WHILE WRITING
+  [ ] Each sentence has a subject and a verb and is complete.
+  [ ] Each paragraph has one main idea.
+  [ ] I use active voice by default.
+  [ ] I use specific words, not vague ones.
+  [ ] I connect ideas with fitting transitions.
+  [ ] My tense is consistent.
+  [ ] I vary sentence length and structure.
+
+AFTER WRITING
+  [ ] I read it aloud.
+  [ ] I removed filler, repetition, and clichés.
+  [ ] Subject-verb and pronoun agreement are correct.
+  [ ] Spelling is checked and consistent (British or American).
+  [ ] Punctuation and capitalization are correct.
+  [ ] Facts are true; nothing is invented.
+  [ ] The tone fits the reader.
+  [ ] The first sentence delivers the main point or hooks the reader.
+  [ ] The ending is clear and finished.
+
+THE FIVE-LINE SUMMARY OF GOOD ENGLISH
+  1. Say what you mean, plainly.
+  2. Build every sentence with a clear subject and verb.
+  3. Keep one idea in each paragraph.
+  4. Choose exact words and cut the rest.
+  5. Read it again before you share it.
+
+================================================================================
+                              END OF CURRICULUM
+================================================================================
